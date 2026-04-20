@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dosti Page</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: lightblue;
+      margin-top: 100px;
+    }
+    h1 {
+      color: darkblue;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="question">Ravi, Tum mere dost ho?</h1>
+  <button onclick="yesClicked()">Haan</button>
+  <button onclick="noClicked()">Nahi</button>
+
+  <script>
+    function yesClicked() {
+      document.getElementById("question").innerText = "Tu dost nahi, bhai hai apna!";
+    }
+    function noClicked() {
+      document.getElementById("question").innerText = "Arre, mazak kar raha tha 😅";
+    }
+  </script>
+</body>
+</html>
